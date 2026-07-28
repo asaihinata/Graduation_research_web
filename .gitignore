@@ -1,0 +1,27 @@
+# Python
+__pycache__
+*.pyc
+# vscode
+my-project.code-workspace
+.vscode/*.local.json
+.vscode/settings.json
+# AI
+# Gemini
+GEMINI.md
+.gemini/
+.geminiignore
+# Claude Code
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.claudeignore
+# その他
+.git
+*.egg-info
+.venv
+.dll
+.exe
+.ini
+.DS_Store
+.env
+*.txt

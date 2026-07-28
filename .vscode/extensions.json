@@ -1,0 +1,20 @@
+{
+    "recommendations": [
+        "aaron-bond.better-comments",
+        "doggy8088.netcore-editorconfiggenerator",
+        "donjayamanne.githistory",
+        "donjayamanne.jquerysnippets",
+        "eamodio.gitlens",
+        "ecmel.vscode-html-css",
+        "mhutchie.git-graph",
+        "MS-CEINTL.vscode-language-pack-ja",
+        "ReprEng.csv",
+        "ritwickdey.LiveServer",
+        "shd101wyy.markdown-preview-enhanced",
+        "SimonSiefke.svg-preview",
+        "Swellaby.workspace-config-plus",
+        "xabikos.JavaScriptSnippets",
+        "yzane.markdown-pdf",
+        "yzhang.markdown-all-in-one",
+    ]
+}
