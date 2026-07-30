@@ -1,3 +1,10 @@
+---
+markdown:
+    image_dir: /img
+    path: howto_md_math_.md
+    ignore_from_front_matter: false
+    absolute_image_path: false
+---
 # Markdownで数式の書き方
 Markdownは,LaTeXを使用して数式を埋め込むことができ技術文書,学術論文,教材に専門的な数学表現機能を提供します。
 

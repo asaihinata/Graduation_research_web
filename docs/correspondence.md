@@ -1,3 +1,10 @@
+---
+markdown:
+    image_dir: /img
+    path: correspondence_.md
+    ignore_from_front_matter: false
+    absolute_image_path: false
+---
 # 対応
 
 ## OS

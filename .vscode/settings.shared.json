@@ -1,5 +1,7 @@
 {
+    "editor.linkedEditing": true,
     "files.encoding": "utf8",
     "files.trimTrailingWhitespace": true,
-    "gitlens.codeLens.enabled": true
+    "gitlens.codeLens.enabled": true,
+    "workspaceConfigPlus.arrayMerge": "overwrite"
 }

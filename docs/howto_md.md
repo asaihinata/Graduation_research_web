@@ -1,6 +1,9 @@
 ---
 markdown:
-  path: output.md
+    image_dir: /img
+    path: howto_md_.md
+    ignore_from_front_matter: false
+    absolute_image_path: false
 ---
 # Markdown 記法マニュアル
 
@@ -74,7 +77,7 @@ markdown:
 
 **表示結果**
 
-1行目(行末に半角スペース×2)  
+1行目(行末に半角スペース×2)
 2行目
 
 ### 1.3 引用(Blockquote)
