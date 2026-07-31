@@ -5,7 +5,7 @@ markdown:
     ignore_from_front_matter: false
     absolute_image_path: false
 ---
-# 対応
+# 対応する機種とOS
 
 ## OS
 Windows
@@ -17,6 +17,9 @@ Android
 Chrome
 Safari
 Edge
+
+## サイズ
+未定
 
 参考
 [statcounter global stats](https://gs.statcounter.com/)
